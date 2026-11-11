@@ -1,54 +1,62 @@
-/* 1. GENERALES */
 body {
     background-color: #fcf8f2;
     color: #2b1e1a;
     font-family: Arial, sans-serif;
     line-height: 1.5;
-}
+     }
 h1 {
-    color: #6b0f1a;
+    color: #fcf8f2;
     text-align: center;
     font-size: 2.5rem;
-}
+   }
+header {
+    padding: 2%;
+    display: flex;
+    justify-content: space-around;   
+    align-items: center;
+    background-color: #5e0812;
+    flex-wrap: wrap
+
+    ;
+       }
+.logo  {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+       }
+
+
+.redes {
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+       }
 h2, h3 {
     color: #9e2a2b;
     text-decoration: underline; 
-}
+       }
 h4 {
-    color: #9e2a2b;
-    text-decoration: underline;
-}
+    color: #fcf8f2;
+   }
+.arroz { 
+    display: block;        /* 1. Convierte la imagen/video en un bloque independiente */
+    width: 650px;          /* Ancho deseado */
+    max-width: 100%;       /* Para que no se rompa en pantallas chicas de celulares */
+    height: 350px;         /* Alto deseado */
+    border-radius: 8%;     /* Tus esquinas redondeadas */
+    margin: 20px auto;     /* 2. ¡EL SECRETO! "auto" a los lados centra la caja perfectamente */
+       }
+
+
+
+
+
+
+
 .titulo-centrado {
     text-align: center;
     margin-top: 40px;
-}
-img {
-    display: block;
-    max-width: 700px;
-    width: 100%;
-    height: auto;
-    margin: 1px auto;
-    border-radius: 8px;
-}
-iframe {
-    display: block;
-    max-width: 550px;
-    width: 100%;
-    margin: 1px auto;
-    border-radius: 8px;
-}
-.contenedor-multimedia {
-    display: flex;
-    justify-content: space-around;
-    gap: 20px;
-    flex-wrap: wrap;
-    margin: 30px 0; 
-}
-.columna {
-    flex: 1;
-    min-width: 300px;
-    text-align: center;
-}
+                 }
 .lista-recetas {
     display: flex;
     flex-wrap: wrap;
@@ -58,7 +66,7 @@ iframe {
     max-width: 600px;  
     margin: 20px auto;
     list-style: none;
-}
+              }
 .lista-recetas li {
     background-color: #f4eae1; 
     border: 1px solid #d8c3b6; 
@@ -68,12 +76,31 @@ iframe {
     box-sizing: border-box;    
     text-align: center;        
     list-style: none;
-}
+                  }
 .lista-recetas a {
     color: #6b0f1a;
     text-decoration: none;
     font-weight: bold;
-}
+                  }
 .lista-recetas a:hover {
     text-decoration: underline;
-}
+                       }
+.mapa {
+    width: 550px;
+    height: 300px;
+    border-radius: 8%;
+    margin: 1%;
+      }                      
+footer  {
+    display: flex;
+    justify-content: space-around;   
+    align-items: center;
+    background-color: #5e0812;
+    flex-wrap: wrap;
+       }
+
+
+
+
+
+
